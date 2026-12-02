@@ -1,6 +1,6 @@
 name = "VoxelModel"
 uuid = "4956fa17-11d8-4a0b-a900-0a865cb13992"
-version = "2.3.0"
+version = "2.3.1"
 authors = ["Jake W. Liu"]
 
 [deps]
@@ -16,7 +16,7 @@ BatchAssign = "1"
 Combinatorics = "1"
 JLD = "0.13.5"
 PlotlyGeometries = "2.3.0"
-PlotlySupply = "1.4.0"
+PlotlySupply = "1.4.0, 2"
 julia = "1.10"
 
 [extras]
