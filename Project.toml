@@ -1,6 +1,6 @@
 name = "VoxelModel"
 uuid = "4956fa17-11d8-4a0b-a900-0a865cb13992"
-version = "2.3.1"
+version = "2.4.0"
 authors = ["Jake W. Liu"]
 
 [deps]
